@@ -4,7 +4,8 @@ def func1():
     x = int(input('num:'))
     while x != 0:
         lst.append(x)
-        x = int(input('num:'))
+        num = int(input('num:'))
+    print('You added', len(lst), 'numbers.')
     return lst
 
 def func2(data):
